@@ -1,0 +1,46 @@
+[
+  {
+    "id": "1",
+    "userId": "demo-user-1",
+    "userName": "Alice Johnson",
+    "restaurantId": "1",
+    "menuItemId": null,
+    "orderId": null,
+    "rating": 5,
+    "comment": "Amazing pizza! The crust was perfect and the ingredients were fresh. Will definitely order again!",
+    "createdAt": "2024-01-15T18:30:00.000Z"
+  },
+  {
+    "id": "2",
+    "userId": "demo-user-2",
+    "userName": "Bob Smith",
+    "restaurantId": "2",
+    "menuItemId": null,
+    "orderId": null,
+    "rating": 4,
+    "comment": "Great burgers and fast delivery. The fries were a bit cold but overall good experience.",
+    "createdAt": "2024-01-16T19:45:00.000Z"
+  },
+  {
+    "id": "3",
+    "userId": "demo-user-3",
+    "userName": "Carol Davis",
+    "restaurantId": "3",
+    "menuItemId": null,
+    "orderId": null,
+    "rating": 5,
+    "comment": "Best sushi in town! Fresh fish and excellent presentation. The miso soup was delicious too.",
+    "createdAt": "2024-01-17T20:15:00.000Z"
+  },
+  {
+    "id": "4",
+    "userId": "demo-user-1",
+    "userName": "Alice Johnson",
+    "restaurantId": null,
+    "menuItemId": "1",
+    "orderId": null,
+    "rating": 5,
+    "comment": "The best Margherita pizza I've ever had! Perfect balance of flavors.",
+    "createdAt": "2024-01-18T12:30:00.000Z"
+  }
+]

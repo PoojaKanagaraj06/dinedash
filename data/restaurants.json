@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "name": "Pizza Palace",
+    "location": "123 Main Street, Downtown",
+    "phone": "(555) 123-4567",
+    "email": "contact@pizzapalace.com",
+    "timings": "11:00 AM - 11:00 PM",
+    "description": "Authentic Italian pizzas with fresh ingredients and traditional recipes",
+    "rating": 4.5,
+    "totalReviews": 128,
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "name": "Burger Kingdom",
+    "location": "456 Oak Avenue, Midtown",
+    "phone": "(555) 987-6543",
+    "email": "info@burgerkingdom.com",
+    "timings": "10:00 AM - 10:00 PM",
+    "description": "Gourmet burgers and crispy fries made with premium ingredients",
+    "rating": 4.2,
+    "totalReviews": 89,
+    "createdAt": "2024-01-02T00:00:00.000Z"
+  },
+  {
+    "id": "3",
+    "name": "Sushi Zen",
+    "location": "789 Cherry Lane, Uptown",
+    "phone": "(555) 456-7890",
+    "email": "hello@sushizen.com",
+    "timings": "5:00 PM - 12:00 AM",
+    "description": "Fresh sushi and Japanese cuisine prepared by master chefs",
+    "rating": 4.8,
+    "totalReviews": 215,
+    "createdAt": "2024-01-03T00:00:00.000Z"
+  }
+]
