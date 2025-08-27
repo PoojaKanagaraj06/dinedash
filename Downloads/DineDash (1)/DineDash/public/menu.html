@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - FoodieExpress</title>
+    <link href="https://cdn.replit.com/agent/bootstrap-agent-dark-theme.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fas fa-utensils me-2"></i>FoodieExpress
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="menu.html">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cart.html">
+                            Cart <span id="cartCount" class="badge bg-warning text-dark">0</span>
+                        </a>
+                    </li>
+                </ul>
+                <ul class="navbar-nav" id="navbarUserInfo">
+                    <!-- User info will be loaded here -->
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-4">
+        <!-- Enhanced Filters -->
+        <div class="row mb-4">
+            <div class="col-12">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body">
+                        <!-- Header -->
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <div>
+                                <h2 class="h4 mb-1 text-warning">Delicious Menu</h2>
+                                <p class="text-muted mb-0">Discover amazing dishes from top-rated restaurants</p>
+                            </div>
+                            <div class="d-flex align-items-center">
+                                <label for="sortSelect" class="form-label me-2 mb-0 small">Sort by:</label>
+                                <select class="form-select form-select-sm" id="sortSelect" style="width: auto;">
+                                    <option value="popularity">Popularity</option>
+                                    <option value="rating">Rating</option>
+                                    <option value="price-low">Price: Low to High</option>
+                                    <option value="price-high">Price: High to Low</option>
+                                    <option value="newest">Newest</option>
+                                    <option value="name">Name A-Z</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Main Filters -->
+                        <div class="row g-3">
+                            <div class="col-md-6 col-lg-3">
+                                <label for="searchInput" class="form-label small fw-medium">Search</label>
+                                <div class="input-group">
+                                    <span class="input-group-text"><i class="fas fa-search"></i></span>
+                                    <input type="text" class="form-control" id="searchInput" placeholder="Search dishes, restaurants...">
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-3">
+                                <label for="restaurantFilter" class="form-label small fw-medium">Restaurant</label>
+                                <select class="form-select" id="restaurantFilter">
+                                    <option value="">All Restaurants</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6 col-lg-3">
+                                <label for="categoryFilter" class="form-label small fw-medium">Category</label>
+                                <select class="form-select" id="categoryFilter">
+                                    <option value="">All Categories</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6 col-lg-3">
+                                <label for="priceFilter" class="form-label small fw-medium">Price Range</label>
+                                <select class="form-select" id="priceFilter">
+                                    <option value="">Any Price</option>
+                                    <option value="0-10">Under $10</option>
+                                    <option value="10-15">$10 - $15</option>
+                                    <option value="15-20">$15 - $20</option>
+                                    <option value="20+">$20+</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Filter Tags -->
+                        <div class="row mt-3">
+                            <div class="col-12">
+                                <div class="d-flex flex-wrap gap-2 align-items-center">
+                                    <small class="text-muted me-2">Quick filters:</small>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="checkbox" id="vegetarianOnly">
+                                        <label class="form-check-label small" for="vegetarianOnly">
+                                            <i class="fas fa-leaf text-success me-1"></i>Vegetarian
+                                        </label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="checkbox" id="availableOnly" checked>
+                                        <label class="form-check-label small" for="availableOnly">
+                                            <i class="fas fa-clock text-primary me-1"></i>Available Now
+                                        </label>
+                                    </div>
+                                    <button class="btn btn-outline-warning btn-sm" id="topRatedBtn">
+                                        <i class="fas fa-star me-1"></i>Top Rated
+                                    </button>
+                                    <button class="btn btn-outline-info btn-sm" id="clearFiltersBtn">
+                                        <i class="fas fa-times me-1"></i>Clear All
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Results Info -->
+                        <div class="row mt-3 pt-3 border-top">
+                            <div class="col-12">
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <small class="text-muted">
+                                        Showing <span id="resultCount" class="fw-medium text-warning">0</span> results
+                                    </small>
+                                    <div class="btn-group" role="group" aria-label="View options">
+                                        <input type="radio" class="btn-check" name="viewMode" id="gridView" autocomplete="off" checked>
+                                        <label class="btn btn-outline-secondary btn-sm" for="gridView">
+                                            <i class="fas fa-th"></i>
+                                        </label>
+                                        <input type="radio" class="btn-check" name="viewMode" id="listView" autocomplete="off">
+                                        <label class="btn btn-outline-secondary btn-sm" for="listView">
+                                            <i class="fas fa-list"></i>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Items -->
+        <div class="row">
+            <div class="col-12">
+                <div id="menuContainer">
+                    <!-- Loading State -->
+                    <div class="text-center py-5" id="loadingState">
+                        <div class="spinner-border text-warning" role="status" style="width: 3rem; height: 3rem;">
+                            <span class="visually-hidden">Loading...</span>
+                        </div>
+                        <p class="text-muted mt-3">Loading delicious menu items...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Enhanced Add to Cart Modal -->
+    <div class="modal fade" id="addToCartModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content border-0 shadow">
+                <div class="modal-header border-0 pb-0">
+                    <h5 class="modal-title text-warning">
+                        <i class="fas fa-cart-plus me-2"></i>Add to Cart
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div id="selectedItemInfo"></div>
+                    
+                    <!-- Quantity Selection -->
+                    <div class="row mb-4">
+                        <div class="col-6">
+                            <label for="quantity" class="form-label fw-medium">Quantity</label>
+                            <div class="input-group">
+                                <button class="btn btn-outline-warning" type="button" id="decreaseBtn">
+                                    <i class="fas fa-minus"></i>
+                                </button>
+                                <input type="number" class="form-control text-center fw-bold" id="quantity" value="1" min="1" max="10">
+                                <button class="btn btn-outline-warning" type="button" id="increaseBtn">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <label class="form-label fw-medium">Total Price</label>
+                            <div class="h4 text-warning mb-0" id="totalPrice">$0.00</div>
+                        </div>
+                    </div>
+
+                    <!-- Special Instructions -->
+                    <div class="mb-3">
+                        <label for="specialInstructions" class="form-label fw-medium">
+                            <i class="fas fa-comment-alt me-1"></i>Special Instructions (Optional)
+                        </label>
+                        <textarea class="form-control" id="specialInstructions" rows="3" 
+                                  placeholder="Any special requests, dietary requirements, or cooking preferences..."></textarea>
+                    </div>
+
+                    <!-- Popular Add-ons -->
+                    <div class="mb-3">
+                        <label class="form-label fw-medium">
+                            <i class="fas fa-plus-circle me-1"></i>Popular Add-ons
+                        </label>
+                        <div id="addOnsContainer">
+                            <!-- Add-ons will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer border-0 pt-0">
+                    <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">
+                        <i class="fas fa-times me-1"></i>Cancel
+                    </button>
+                    <button type="button" class="btn btn-warning btn-lg px-4" id="confirmAddToCart">
+                        <i class="fas fa-cart-plus me-2"></i>Add to Cart - <span id="finalPrice">$0.00</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Item Details Modal -->
+    <div class="modal fade" id="itemDetailsModal" tabindex="-1">
+        <div class="modal-dialog modal-xl">
+            <div class="modal-content border-0 shadow">
+                <div class="modal-header border-0">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-0">
+                    <div id="itemDetailsContent">
+                        <!-- Item details will be populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>

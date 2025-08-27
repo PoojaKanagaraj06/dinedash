@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodieExpress - Your Food Delivery Partner</title>
+    <link href="https://cdn.replit.com/agent/bootstrap-agent-dark-theme.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fas fa-utensils me-2"></i>FoodieExpress
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="menu.html">Menu</a>
+                    </li>
+                    <li class="nav-item" id="authNavItems">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li>
+                    <li class="nav-item" id="registerNavItem">
+                        <a class="nav-link" href="register.html">Register</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section text-center text-white">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h1 class="display-4 fw-bold mb-4">Delicious Food Delivered Fast</h1>
+                    <p class="lead mb-4">Order from your favorite restaurants and get fresh, hot food delivered to your doorstep in minutes.</p>
+                    <div class="d-flex gap-3 justify-content-center">
+                        <a href="menu.html" class="btn btn-warning btn-lg">
+                            <i class="fas fa-utensils me-2"></i>Order Now
+                        </a>
+                        <a href="register.html" class="btn btn-outline-light btn-lg">
+                            <i class="fas fa-user-plus me-2"></i>Sign Up
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Why Choose FoodieExpress?</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <div class="feature-icon mb-3">
+                                <i class="fas fa-shipping-fast fa-3x text-warning"></i>
+                            </div>
+                            <h5 class="card-title">Fast Delivery</h5>
+                            <p class="card-text">Get your food delivered in 30 minutes or less with our efficient delivery network.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <div class="feature-icon mb-3">
+                                <i class="fas fa-star fa-3x text-warning"></i>
+                            </div>
+                            <h5 class="card-title">Quality Food</h5>
+                            <p class="card-text">Partner restaurants maintain the highest quality standards for fresh and delicious meals.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <div class="feature-icon mb-3">
+                                <i class="fas fa-credit-card fa-3x text-warning"></i>
+                            </div>
+                            <h5 class="card-title">Easy Payment</h5>
+                            <p class="card-text">Multiple payment options including cash on delivery and secure online payments.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Restaurants -->
+    <section class="py-5 bg-dark bg-opacity-25">
+        <div class="container">
+            <h2 class="text-center mb-5">Popular Restaurants</h2>
+            <div class="row g-4" id="popularRestaurants">
+                <!-- Restaurants will be loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">How It Works</h2>
+            <div class="row g-4">
+                <div class="col-md-3 text-center">
+                    <div class="step-number mb-3">1</div>
+                    <h5>Browse Menu</h5>
+                    <p>Choose from hundreds of restaurants and thousands of dishes.</p>
+                </div>
+                <div class="col-md-3 text-center">
+                    <div class="step-number mb-3">2</div>
+                    <h5>Add to Cart</h5>
+                    <p>Select your favorite items and add them to your cart.</p>
+                </div>
+                <div class="col-md-3 text-center">
+                    <div class="step-number mb-3">3</div>
+                    <h5>Place Order</h5>
+                    <p>Review your order and proceed to secure checkout.</p>
+                </div>
+                <div class="col-md-3 text-center">
+                    <div class="step-number mb-3">4</div>
+                    <h5>Enjoy Food</h5>
+                    <p>Sit back and relax while we deliver your food hot and fresh.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5><i class="fas fa-utensils me-2"></i>FoodieExpress</h5>
+                    <p>Your trusted food delivery partner, bringing delicious meals to your doorstep.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="menu.html" class="text-white-50">Menu</a></li>
+                        <li><a href="orders.html" class="text-white-50">My Orders</a></li>
+                        <li><a href="dashboard.html" class="text-white-50">Dashboard</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Contact</h5>
+                    <p class="text-white-50">
+                        <i class="fas fa-phone me-2"></i>1-800-FOODIE<br>
+                        <i class="fas fa-envelope me-2"></i>support@foodieexpress.com
+                    </p>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                <p>&copy; 2025 FoodieExpress. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/app.js"></script>
+    <script>
+        // Load popular restaurants on home page
+        document.addEventListener('DOMContentLoaded', function() {
+            loadPopularRestaurants();
+        });
+
+        async function loadPopularRestaurants() {
+            try {
+                const response = await fetch('http://localhost:8000/api/restaurants');
+                const restaurants = await response.json();
+                
+                const container = document.getElementById('popularRestaurants');
+                
+                if (restaurants.length === 0) {
+                    container.innerHTML = '<div class="col-12 text-center"><p class="text-muted">No restaurants available at the moment.</p></div>';
+                    return;
+                }
+
+                container.innerHTML = restaurants.slice(0, 4).map(restaurant => `
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body">
+                                <h6 class="card-title">${restaurant.name}</h6>
+                                <p class="card-text text-muted small">
+                                    <i class="fas fa-map-marker-alt me-1"></i>${restaurant.location}
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="rating">
+                                        <i class="fas fa-star text-warning"></i>
+                                        <span>${restaurant.rating || 'New'}</span>
+                                        ${restaurant.totalReviews ? `<small class="text-muted">(${restaurant.totalReviews})</small>` : ''}
+                                    </div>
+                                    <small class="text-muted">${restaurant.timings}</small>
+                                </div>
+                                <a href="menu.html?restaurant=${restaurant.id}" class="btn btn-outline-warning btn-sm mt-2">
+                                    View Menu
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                `).join('');
+            } catch (error) {
+                console.error('Error loading restaurants:', error);
+                document.getElementById('popularRestaurants').innerHTML = 
+                    '<div class="col-12 text-center"><p class="text-danger">Error loading restaurants. Please try again later.</p></div>';
+            }
+        }
+    </script>
+</body>
+</html>
